@@ -30,10 +30,6 @@ durable project knowledge, and carefully scoped automation.
   [CoinGecko](https://github.com/gering/MoneyMoney-CoinGecko-Extension),
   [auxmoney](https://github.com/gering/MoneyMoney-auxmoney-Extension), and
   [Bitget](https://github.com/gering/MoneyMoney-Bitget-Extension).
-- **Earlier mobile foundations** —
-  [caching for Cocoa/iOS](https://github.com/gering/CacheStore) and a
-  [wrapper for missing Xamarin iOS EventKit bindings][eventkit-wrapper].
-
 ## Tech
 
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
@@ -50,5 +46,3 @@ durable project knowledge, and carefully scoped automation.
 The best place to learn more or get in touch is
 **[robertgering.de](https://www.robertgering.de)**. You can also explore my work
 here on **[GitHub](https://github.com/gering?tab=repositories)**.
-
-[eventkit-wrapper]: https://github.com/gering/EventKitPermissionsWrapper
