@@ -21,10 +21,6 @@ durable project knowledge, and carefully scoped automation.
   collection of reusable plugins for AI-assisted development workflows.
 - **[Agent plugins](https://github.com/gering/agent-plugins)** — native Codex and
   Grok companions to the Claude Code plugin collection.
-- **Earlier Claude tooling** — archived explorations of
-  [lightweight project knowledge](https://github.com/gering/claude-knowledge-system)
-  and [task and worktree workflows](https://github.com/gering/claude-work-system)
-  for Claude Code.
 - **[Tiny-JSON](https://github.com/gering/Tiny-JSON)** — a compact C# JSON
   serializer that works with Unity3D.
 - **[MoneyMoney extensions](https://github.com/gering/MoneyMoney-CoinGecko-Extension)**
