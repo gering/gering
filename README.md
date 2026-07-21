@@ -1,12 +1,11 @@
 # Hi, I'm Robert Gering
 
-**iOS engineer moving into AI tooling and developer automation**, based in
-Karlsruhe, Germany.
+**Building useful software—from iOS apps to AI tooling and developer
+automation.**
 
-I build practical software where mobile engineering, automation, and AI-assisted
-development meet. My current focus is agentic developer tooling: making coding
-agents more useful through reusable workflows, durable project knowledge, and
-carefully scoped automation.
+I'm an iOS engineer based in Karlsruhe, Germany. My current focus is agentic
+developer tooling: making coding agents more useful through reusable workflows,
+durable project knowledge, and carefully scoped automation.
 
 ## What I do
 
