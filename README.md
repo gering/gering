@@ -30,6 +30,7 @@ durable project knowledge, and carefully scoped automation.
   [CoinGecko](https://github.com/gering/MoneyMoney-CoinGecko-Extension),
   [auxmoney](https://github.com/gering/MoneyMoney-auxmoney-Extension), and
   [Bitget](https://github.com/gering/MoneyMoney-Bitget-Extension).
+
 ## Tech
 
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
